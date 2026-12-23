@@ -2,6 +2,7 @@
   "name": "gmuz",
   "displayName": "C++ Emmet",
   "publisher": "GMUZ",
+  "icon": "icon.png",
   "description": "C++ code generatori",
   "version": "1.0.0",
   "engines": {
