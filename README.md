@@ -18,28 +18,28 @@ Write less, code faster! C++ Emmet helps you generate common C++ code structures
 ## 🎬 Demos
 
 ### Library Includes
-![Library Demo](gif/lib.gif)
+![Library Demo](gmuz/gif/lib.gif)
 
 ### Cout
-![Cout Demo](gif/cout.gif)
+![Cout Demo](gmuz/gif/cout.gif)
 
 ### Cin
-![Cin Demo](gif/cin.gif)
+![Cin Demo](gmuz/gif/cin.gif)
 
 ### If
-![If Demo](gif/if.gif)
+![If Demo](gmuz/gif/if.gif)
 
 ### Else If
-![Else If Demo](gif/elseif.gif)
+![Else If Demo](gmuz/gif/elseif.gif)
 
 ### Comparison
-![Comparison Demo](gif/func.gif)
+![Comparison Demo](gmuz/gif/func.gif)
 
 ### Switch
-![Switch Demo](gif/switch.gif)
+![Switch Demo](gmuz/gif/switch.gif)
 
 ### For Loop
-![For Demo](gif/for.gif)
+![For Demo](gmuz/gif/for.gif)
 
 ## 🚀 Usage
 
